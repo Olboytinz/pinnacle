@@ -13,11 +13,11 @@ function toggleAcct(){
         emaill.value = '';
         pwd.value = '';
     } else invald.classList.toggle('hidden');
-}
+};
 function removere(){
     ifcor.classList.toggle('hidden');
     wrapper.classList.toggle('hidden');
     invald.classList.remove('hidden');
-}
+};
 logbtn.addEventListener('click', toggleAcct);
 signo.addEventListener('click', removere);
