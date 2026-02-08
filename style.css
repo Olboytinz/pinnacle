@@ -1,0 +1,186 @@
+body{
+    margin: 0;
+    display: flex;
+    padding: 5px;
+    background-color: rgb(17 24 39);
+    flex-direction: column;
+    align-items: center;
+    font-family: Calibri;
+}
+.logos{
+    max-height: 40px;
+}
+.cont{
+    margin: auto;
+}
+.top{
+    margin: 40px 0 50px;
+    font-family: calibri;
+        align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.imgdiv{
+    padding: 10px 20px;
+    display: inline-flex;
+    border-width: 1px;
+    border: solid;
+    border-radius: 1rem;
+    border-color: rgb(55 65 81 / 0.5);
+}
+.welco{
+    color: #ffffff;
+    margin: 30px 0 0 ;
+}
+.welcodiv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.fctr{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.signintxt{
+    margin: 10px 0 0 ;
+    color: #9ca3af;
+}
+.formmm{
+    background-color: rgb(31 41 55 / 0.9);
+    border-radius: 1rem;
+    min-width: 300px;
+}
+.enterde{
+    padding: 1.5rem 1.5rem 1rem;
+    font: 600 20px Calibri;
+    color: #ffffff;
+    border-width: 1px;
+    border: solid;
+    border-radius: 1rem;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-color: rgb(55 65 81 / 0.13);
+}
+.enterde p{
+    margin: 0;
+    text-align: center;
+}
+.formmm input.fs{
+    background-color: rgb(55 65 81 / 0.5);
+    border: 0;
+    width: 80%;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+.formmm input{
+    outline-width: 0;
+    color: #ffffff;
+}
+.formmm input::placeholder{
+    /* font: 100 10px calibri; */
+    font-family: CALIBRI;
+    color: rgb(209 213 219);
+}
+.form{
+    padding:  0 15px;
+}
+.formfield{
+    margin: 25px 0 0 ;
+}
+.formfield p{
+    margin:  0;
+    color: rgb(209 213 219);
+    font-family: CALIBRI;
+    margin: 0 0 10px;
+}
+#check{
+    margin: 0 5px 0 0;
+}
+.keepdiv{
+    display: flex;
+    padding: 0 15px;
+}
+.keepdiv p{
+    font: 100 12px Calibri;
+    color: #d1d5db;
+}
+.ifcorrect{
+    width: 90%;
+    background-color: #ffffff;
+    padding: 25px;
+    display: flex;
+    position: relative;
+    flex-wrap: wrap;
+}
+.welctxt{
+    font-size: 40px;
+    color: #008000;
+    display: flex;
+    white-space: nowrap;
+}
+.personmg{
+    width:45px;
+}
+.checkacct, .secheckact{
+    background: #000000;
+    width: 80%;
+    padding: 5px 20px;
+    margin: 0 0 15px;
+}
+.checkacct h3, .baltxt, .chectxt, .acctbal{
+    color: #ffffff;
+}
+.acctbal{
+    font-size: 50px;
+}
+.baltxt{
+    font-weight: 900;
+}
+.bothflex{
+    flex: 1;
+    min-width: 300px;
+    position: relative;
+}
+.loginbtn{
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 0;
+    margin: 0 40% 10px;
+    background: rgba(45, 59, 78, 0.9);
+    cursor: pointer;
+}
+.bothflex input{
+    margin: 0 0 30px;
+    padding: 1rem;
+}
+.signout{
+    position: absolute;
+    right: 15%;
+    color: #9ca3af;
+    cursor: pointer;
+    font: 600 20px Calibri;
+    border: 0;
+}
+.invalid{
+    color: #ff0000;
+}
+.wrapper{
+    margin: 0 0 50px ;
+}
+.transtxt{
+    color: #ff0000;
+    font: 600 30px Calibri;
+}
+@media (max-width : 350px){
+    .ifcorrect{
+        width: 100%;
+        padding: 25px 0;
+    }
+    .bothflex{
+        min-width: auto;
+    }
+}
+.hidden{
+    display: none;
+}

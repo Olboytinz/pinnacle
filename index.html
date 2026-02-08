@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinnacle Trust Bank</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper" id="wrappa">
+        <div class="cont top">
+            <div class="imgdiv">
+                <img src="./pojjjo.png" alt="" class="logos">
+            </div>
+            <div class="welcodiv">
+                <h2 class="welco">Welcome Back</h2>
+                <p class="signintxt">Sign in to Pinnacle Trust Bank</p>
+            </div>
+        </div>
+        <div class="cont formmm">
+            <div class="enterde">
+                <p>
+                    Enter Your Credentials
+                </p>
+            </div>
+            <div class="form">
+                <p class="invalid hidden" id="inval">Invalid Login Details !!!</p>
+                <div class="formfield">
+                    <p>Email Address or Username</p>
+                    <input type="text" class="fs" placeholder="Enter Your Email Address" id="emaila">
+                </div>
+                <div class="formfield">
+                    <p>Password</p>
+                    <input type="password" class="fs" placeholder="Enter Your Password" id="passworda">
+                </div>
+            </div>
+            <div class="keepdiv">
+                <input type="checkbox" name="check" id="check">
+                <p for="check">Keep me signed in</p>
+            </div>
+            <button  class="loginbtn" id="logbtn">Login</button>
+        </div>
+    </div>
+
+    <div class="ifcorrect hidden" id="ifcorrect">
+        <div class="bothflex">
+            <button class="signout" id="signout">Sign Out</button>
+            <p class="welctxt">Welcome James <img src="./person.png" alt="" class="personmg"> </p>
+            <p class="transtxt">Transfer</p>
+            <input type="number" name="" id="" disabled placeholder="Enter Account Number"><br>
+            <input type="number" name="" id="" disabled placeholder="Enter Amount">        
+        </div>
+        <div class="bothflex">
+            <div class="checkacct">
+                <h3>Checking Account</h3>
+            </div>
+            <div class="secheckact">
+                <p class="chectxt">Checking Account</p>
+                <p class="baltxt">Balance</p>
+                <p class="acctbal">USD  7,028,455.00</p>
+                <p class="baltxt">Locked</p>
+                <p class="chectxt">USD 7,028,455.00</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
