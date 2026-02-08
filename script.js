@@ -17,7 +17,7 @@ function toggleAcct(){
 function removere(){
     ifcor.classList.toggle('hidden');
     wrapper.classList.toggle('hidden');
-    invald.classList.toggle('hidden');
+    invald.classList.remove('hidden');
 }
 logbtn.addEventListener('click', toggleAcct);
 signo.addEventListener('click', removere);
